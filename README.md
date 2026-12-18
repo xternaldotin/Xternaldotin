@@ -16,10 +16,3 @@ Our focus is on building reliable, scalable, and future-ready digital experience
 
 - **Website:** https://xternal.co.in
 - **Careers:** https://careers.xternal.co.in
-
----
-
-<p align="center">
-  <strong>XTERNAL</strong><br/>
-  <em>e(X)ceeds what's impossible.</em>
-</p>
